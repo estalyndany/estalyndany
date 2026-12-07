@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://github.com/estalynD">
-    <img src="https://gh.trylonic.com/api/profile.svg?v=2" alt="estalynD Profile"  />
+  <a href="https://github.com/estalyndany">
+    <img src="https://gh.trylonic.com/api/profile.svg?v=2" alt="estalyndany Profile"  />
   </a>
 </div>
